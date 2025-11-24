@@ -1,0 +1,166 @@
+        body {
+            background: url('https://i.pinimg.com/originals/8e/46/15/8e46150f790fbefe438d9c2767c32ad1.gif') repeat left top;
+            -webkit-animation: 40s linear infinite Mexa, .5s ease-out Mexa;
+            animation: 40s linear infinite Mexa, .5s ease-out Mexa;
+            -webkit-transform-origin: left;
+            transform-origin: left;
+            background-repeat: repeat;
+        }
+        
+        @keyframes Mexa {
+            0% { background-position: 0 0; } 
+            100% { background-position: 100% 0; } 
+        }
+        .bg-roxo { background-color: #ac72f8; }
+        p {
+        color: #ac72f8;
+        font-size: 200%;
+        font-weight: bold;
+        line-height: 1.6;
+        margin: 10px 0;
+        font-family: Arial, sans-serif; 
+        }
+        h1 {
+        color: #ac72f8;
+        font-size: 3rem;
+        font-weight: bold;
+        font-family: 'Arial Black', Arial, sans-serif;
+        text-align: center;
+        margin: 1.25rem 0;
+        text-transform: uppercase;
+        letter-spacing: 0.125rem;
+    
+    
+    -webkit-text-stroke: 0.0625rem black; 
+    text-stroke: 0.0625rem black;
+    
+  
+    text-shadow: 0.125rem 0.125rem 0.25rem rgba(255, 255, 255, 0.7); 
+        }   
+
+        h{
+        color: #ac72f8;
+        font-size: 1rem;
+        font-weight: bold;
+        font-family: 'Arial Black', Arial, sans-serif;
+        text-align: center;
+        margin: 1.25rem 0;
+        text-transform: uppercase;
+        letter-spacing: 0.125rem;
+        }
+
+        .form-contato {
+            max-width: 37.5rem;
+            margin: 2.5rem auto;
+            padding: 1.25rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 0.5rem;
+            box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.3);
+        }
+        .form-contato label {
+            color: #800080;
+            font-weight: bold;
+            font-size: 1.125rem;
+            -webkit-text-stroke: 0.0625rem black;
+            text-stroke: 0.0625rem black;
+            text-shadow: 0.125rem 0.125rem 0.25rem rgba(255, 255, 255, 0.7);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .form-contato input,
+        .form-contato select,
+        .form-contato textarea {
+            width: 100%;
+            padding: 0.75rem;
+            margin-bottom: 1rem;
+            border: 0.125rem solid #800080;
+            border-radius: 0.25rem;
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+        }
+        .form-contato input:focus,
+        .form-contato select:focus,
+        .form-contato textarea:focus {
+            outline: none;
+            border-color: #9932CC;
+            box-shadow: 0 0 0.5rem rgba(128, 0, 128, 0.5);
+        }
+        .form-contato button {
+            background: #800080; /* Roxo */
+            color: white;
+            font-size: 1.125rem;
+            font-weight: bold;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.25rem;
+            cursor: pointer;
+            -webkit-text-stroke: 0.0625rem black;
+            text-stroke: 0.0625rem black;
+            text-shadow: 0.125rem 0.125rem 0.25rem rgba(255, 255, 255, 0.7);
+            transition: background 0.3s;
+        }
+        .form-contato button:hover {
+            background: #9932CC;
+        }
+
+        /* coisas da navbar */
+        .navbar {
+            background-color: #333;
+            color: white;
+            padding: %;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            padding: 5px;
+            background: none;
+            border: none;
+            outline: none;
+        }
+        .sidebar {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            right: 0;
+            background-color: #111;
+            transition: 0.3s;
+            padding-top: 60px;
+            z-index: 999;
+        }
+        .sidebar a {
+            padding: 10px 15px;
+            text-decoration: none;
+            font-size: 18px;
+            color: #818181;
+            display: block;
+
+        }     
+        .sidebar a:hover {
+            color: #f1f1f1;
+        }
+        /* Classe para abrir o menu */
+        .sidebar.open {
+            width: 13%;
+        }
+        /* Overlay para fechar o menu quando clica fora */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            display: none;
+            z-index: 998;
+        }
+        .overlay.show {
+            display: block;
+        }
